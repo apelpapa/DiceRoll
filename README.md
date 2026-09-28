@@ -15,7 +15,3 @@ DiceRoll was one of the first web projects I made, originally built nearly a dec
 - JavaScript
 - jQuery
 - Bootstrap
-
-## Run Locally
-
-No build step is required. Clone or download the repository, then open `index.html` in a browser. An internet connection is needed for the CDN-hosted libraries and fonts.
